@@ -1,0 +1,8 @@
+Listado_de_frutas = ["manzana", "uva", "piña", "melon", "sandia"]
+Listado_de_frutas.append("papaya")
+Listado_de_frutas.append("kiwi")
+Listado_de_frutas.append("naranja")
+
+Listado_de_frutas.pop(1)
+print(Listado_de_frutas)
+
